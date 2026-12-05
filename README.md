@@ -121,6 +121,7 @@
 | [2833-furthest-point-from-origin](https://github.com/shiva154200/Leetcode/tree/master/2833-furthest-point-from-origin) |
 | [3498-reverse-degree-of-a-string](https://github.com/shiva154200/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/shiva154200/Leetcode/tree/master/3499-maximize-active-section-with-trade-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shiva154200/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3612-process-string-with-special-operations-i](https://github.com/shiva154200/Leetcode/tree/master/3612-process-string-with-special-operations-i) |
 ## Hash Table
 |  |
@@ -210,6 +211,7 @@
 | [1929-concatenation-of-array](https://github.com/shiva154200/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shiva154200/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/shiva154200/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shiva154200/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3612-process-string-with-special-operations-i](https://github.com/shiva154200/Leetcode/tree/master/3612-process-string-with-special-operations-i) |
 ## Geometry
 |  |
@@ -297,6 +299,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/shiva154200/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1096-brace-expansion-ii](https://github.com/shiva154200/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/shiva154200/Leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shiva154200/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
