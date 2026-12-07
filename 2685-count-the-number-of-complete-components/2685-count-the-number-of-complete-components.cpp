@@ -12,21 +12,21 @@ public:
             st.pop();
 
             for (int x = 0; x < adj[t].size(); x++) {
-    if (adj[t][x] == 1 && !visited[x]) {
-        visited[x] = true;
-        st.push(x);
-        ans.push_back(x);
-    }
-}
+                if (adj[t][x] == 1 && !visited[x]) {
+                    visited[x] = true;
+                    st.push(x);
+                    ans.push_back(x);
+                }
+            }
         }
 
-        for(int i=0;i<ans.size();i++){
-            for(int j=i+1;j<ans.size();j++){
-                if(adj[ans[i]][ans[j]]==0) return false;
+        for (int i = 0; i < ans.size(); i++) {
+            for (int j = i + 1; j < ans.size(); j++) {
+                if (adj[ans[i]][ans[j]] == 0)
+                    return false;
             }
-         
         }
-           return true;
+        return true;
     }
     int countCompleteComponents(int n, vector<vector<int>>& edges) {
         int ans = 0;
