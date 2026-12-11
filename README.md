@@ -129,6 +129,7 @@
 | [3499-maximize-active-section-with-trade-i](https://github.com/shiva154200/Leetcode/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shiva154200/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3612-process-string-with-special-operations-i](https://github.com/shiva154200/Leetcode/tree/master/3612-process-string-with-special-operations-i) |
+| [3983-subsequence-after-one-replacement](https://github.com/shiva154200/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -248,6 +249,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shiva154200/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1861-rotating-the-box](https://github.com/shiva154200/Leetcode/tree/master/1861-rotating-the-box) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/shiva154200/Leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3983-subsequence-after-one-replacement](https://github.com/shiva154200/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
