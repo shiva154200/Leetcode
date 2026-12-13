@@ -12,6 +12,7 @@
 | [0485-max-consecutive-ones](https://github.com/shiva154200/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0835-image-overlap](https://github.com/shiva154200/Leetcode/tree/master/0835-image-overlap) |
 | [0848-shifting-letters](https://github.com/shiva154200/Leetcode/tree/master/0848-shifting-letters) |
+| [0849-maximize-distance-to-closest-person](https://github.com/shiva154200/Leetcode/tree/master/0849-maximize-distance-to-closest-person) |
 | [1254-number-of-closed-islands](https://github.com/shiva154200/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/shiva154200/Leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shiva154200/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
