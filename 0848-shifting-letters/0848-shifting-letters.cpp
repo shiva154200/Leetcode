@@ -1,20 +1,13 @@
 class Solution {
 public:
     string shiftingLetters(string s, vector<int>& shifts) {
+        int shift = 0;
 
-        int n=shifts.size();
-        
-        for(int i=n-2;i>=0;i--){
-            shifts[i]=(shifts[i]+shifts[i+1])%26;
-        }
-
-        for(int i=0;i<n;i++){
-            s[i]=char((s[i]-97+shifts[i])%26+97);
+        for(int i = shifts.size()-1; i >= 0; i--) {
+            shift = (shift + shifts[i]) % 26;
+            s[i] = 'a' + (s[i] - 'a' + shift) % 26;
         }
 
         return s;
-
-
-        
     }
 };
