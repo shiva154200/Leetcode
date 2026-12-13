@@ -121,6 +121,7 @@
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/shiva154200/Leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/shiva154200/Leetcode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/shiva154200/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/shiva154200/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1864-minimum-number-of-swaps-to-make-the-binary-string-alternating](https://github.com/shiva154200/Leetcode/tree/master/1864-minimum-number-of-swaps-to-make-the-binary-string-alternating) |
 | [1869-longer-contiguous-segments-of-ones-than-zeros](https://github.com/shiva154200/Leetcode/tree/master/1869-longer-contiguous-segments-of-ones-than-zeros) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/shiva154200/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
