@@ -95,6 +95,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/shiva154200/Leetcode/tree/master/0002-add-two-numbers) |
 | [0223-rectangle-area](https://github.com/shiva154200/Leetcode/tree/master/0223-rectangle-area) |
+| [0319-bulb-switcher](https://github.com/shiva154200/Leetcode/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shiva154200/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/shiva154200/Leetcode/tree/master/0836-rectangle-overlap) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shiva154200/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -415,4 +416,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/shiva154200/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/shiva154200/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
