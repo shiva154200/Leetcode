@@ -116,6 +116,7 @@
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/shiva154200/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3870-count-commas-in-range](https://github.com/shiva154200/Leetcode/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/shiva154200/Leetcode/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/shiva154200/Leetcode/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -149,6 +150,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shiva154200/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shiva154200/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3612-process-string-with-special-operations-i](https://github.com/shiva154200/Leetcode/tree/master/3612-process-string-with-special-operations-i) |
+| [3894-traffic-signal-color](https://github.com/shiva154200/Leetcode/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/shiva154200/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Hash Table
 |  |
@@ -248,6 +250,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shiva154200/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3612-process-string-with-special-operations-i](https://github.com/shiva154200/Leetcode/tree/master/3612-process-string-with-special-operations-i) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/shiva154200/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/shiva154200/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Geometry
 |  |
 | ------- |
