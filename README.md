@@ -404,6 +404,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/shiva154200/Leetcode/tree/master/1791-find-center-of-star-graph) |
 | [2685-count-the-number-of-complete-components](https://github.com/shiva154200/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 ## String Matching
 |  |
