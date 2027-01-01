@@ -78,6 +78,7 @@
 | [0022-generate-parentheses](https://github.com/shiva154200/Leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/shiva154200/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0055-jump-game](https://github.com/shiva154200/Leetcode/tree/master/0055-jump-game) |
+| [0072-edit-distance](https://github.com/shiva154200/Leetcode/tree/master/0072-edit-distance) |
 | [0097-interleaving-string](https://github.com/shiva154200/Leetcode/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/shiva154200/Leetcode/tree/master/0115-distinct-subsequences) |
 | [0647-palindromic-substrings](https://github.com/shiva154200/Leetcode/tree/master/0647-palindromic-substrings) |
@@ -127,6 +128,7 @@
 | [0020-valid-parentheses](https://github.com/shiva154200/Leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/shiva154200/Leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/shiva154200/Leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0072-edit-distance](https://github.com/shiva154200/Leetcode/tree/master/0072-edit-distance) |
 | [0097-interleaving-string](https://github.com/shiva154200/Leetcode/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/shiva154200/Leetcode/tree/master/0115-distinct-subsequences) |
 | [0606-construct-string-from-binary-tree](https://github.com/shiva154200/Leetcode/tree/master/0606-construct-string-from-binary-tree) |
