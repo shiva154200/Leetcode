@@ -1,52 +1,32 @@
-/**
- * Definition for a binary tree node.
- * struct TreeNode {
- *     int val;
- *     TreeNode *left;
- *     TreeNode *right;
- *     TreeNode() : val(0), left(nullptr), right(nullptr) {}
- *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
- *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
- * };
- */
 class Solution {
 public:
+    TreeNode* helper(vector<int>& inorder, int l, int r,
+                     int &idx, unordered_map<int,int>& mp,
+                     vector<int>& postorder) {
 
-  TreeNode* helper(vector<int>& inorder, int l,int r, unordered_map<int,int>&mp){
-    if(l>r) return nullptr;
+        if (l > r) return nullptr;
 
-    int idx=l;
-    int val=4000;
+        int rootVal = postorder[idx--];
 
-    for(int i=l;i<=r;i++){
-        if(mp[inorder[i]]<val){
-            idx=i;
-            val=mp[inorder[i]];
-        }
+        TreeNode* root = new TreeNode(rootVal);
+
+        int pos = mp[rootVal];
+
+        root->right = helper(inorder, pos + 1, r, idx, mp, postorder);
+        root->left = helper(inorder, l, pos - 1, idx, mp, postorder);
+
+        return root;
     }
 
-    TreeNode*t=new TreeNode(inorder[idx]);
-    t->left=helper(inorder,l,idx-1,mp);
-    t->right=helper(inorder,idx+1,r,mp);
-
-    return t;
-
-  }
-
-
     TreeNode* buildTree(vector<int>& inorder, vector<int>& postorder) {
-        int n=inorder.size();
-        unordered_map<int,int>mp;
-        int k=n;
-        for(int x:postorder){
-            mp[x]=k;
-            k--;   
+        unordered_map<int,int> mp;
+
+        for (int i = 0; i < inorder.size(); i++) {
+            mp[inorder[i]] = i;
         }
 
-        return helper(inorder,0,n-1,mp);
+        int idx = postorder.size() - 1;
 
-        
-
-        
+        return helper(inorder, 0, inorder.size() - 1, idx, mp, postorder);
     }
 };
